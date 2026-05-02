@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vector Architect 3D - Universitas Siliwangi</title>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bottom-gradient-overlay"></div>
+
+<nav class="navbar">
+    <div class="nav-logo">VECTOR ARCHITECT 3D</div>
+    <ul class="nav-links">
+        <li><a onclick="showPage('home')">HOME</a></li>
+        <li><a onclick="showPage('feature')">3D VECTOR</a></li>
+        <li><a onclick="showPage('team')">OUR TEAM</a></li>
+    </ul>
+</nav>
+
+<section id="home" class="page active">
+    <div class="hero-container">
+        <h1 class="main-title">Vector Architect 3D</h1>
+        <p class="description">
+            Aplikasi visualisasi interaktif untuk memahami konsep vektor dalam ruang Kartesius. 
+            Dirancang untuk membantu mahasiswa Informatika dalam mata kuliah Matematika Diskrit dan Kalkulus.
+        </p>
+        <button class="btn-explore" onclick="showPage('feature')">Mulai Explore</button>
+    </div>
+</section>
+
+<section id="feature" class="page">
+    <div id="ui-panel">
+        <h2 class="panel-title">Vector Architect</h2>
+        <div class="input-section">
+            <label>Komponen Vektor (X, Y, Z)</label>
+            <div class="input-row">
+                <input type="number" id="vx" value="4">
+                <input type="number" id="vy" value="5">
+                <input type="number" id="vz" value="3">
+            </div>
+        </div>
+        <div class="data-display">
+            <p>Vektor: <span class="val" id="vec-text">(4, 5, 3)</span></p>
+            <p>Magnitudo: <span class="val" id="vec-mag">7.07</span></p>
+        </div>
+    </div>
+
+    <div id="labels-container">
+        <div id="label-x" class="label-3d axis" style="color: #ff4444;">X</div>
+        <div id="label-y" class="label-3d axis" style="color: #44ff44;">Y</div>
+        <div id="label-z" class="label-3d axis" style="color: #4444ff;">Z</div>
+        <div id="label-vec" class="vec-tag">(4, 5, 3)</div>
+    </div>
+</section>
+
+<section id="team" class="page">
+    <h1 class="team-title">Our Creative Team</h1>
+    <div class="team-grid">
+        <div class="team-card">
+    <img src="hasna.jpeg" class="img-box" alt="Hasna Nazma Syahidah">
+    <h3>Hasna Nazma Syahidah</h3>
+    <p>NPM: 257006111067</p>
+</div>
+        <div class="team-card">
+    <img src="ihsan.jpeg" class="img-box" alt="Ihsan Nugraha">
+    <h3>Ihsan Nugraha</h3>
+    <p>NPM: 257006111095</p>
+</div>
+        <div class="team-card">
+    <img src="ryzen.jpeg" class="img-box" alt="Rhayzan Noufal A. A. ">
+    <h3>Rhayzan Noufal A. A. </h3>
+    <p>NPM: 257006111105</p>
+</div>
+        <div class="team-card">
+    <img src="alia.jpg" class="img-box" alt="Alia Zirlyanti Aripin">
+    <h3>Alia Zirlyanti Aripin</h3>
+    <p>NPM: 257006111111</p>
+</div>
+        <div class="team-card">
+    <img src="ido.jpeg" class="img-box" alt="Ridho Fadillah">
+    <h3>Ridho Fadillah</h3>
+    <p>NPM: 257006111114</p>
+</div>
+        <div class="team-card">
+    <img src="ipi.jpeg" class="img-box" alt="Silpia Siti Pebriyani">
+    <h3>Silpia Siti Pebriyani</h3>
+    <p>NPM: 257006111116</p>
+</div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
